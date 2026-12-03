@@ -1,10 +1,3 @@
-/*
-  VOICE: confident, technical, personal — a student engineer's poster.
-  IDEA: a dark editorial poster with a huge red PORTFOLIO word behind the portrait (per reference).
-  PICTURE: the portrait over the red wordmark; projects drawn as red-on-black circuit schematics.
-  COLOUR & TYPE: black #0a0a0a, panel #121212, red #e10613; Anton titles, Inter body, Mr Dafoe script.
-  LAYOUT: full-bleed hero, project rail, three-column info band, contact band with form.
-*/
 :root {
   color-scheme: dark;
   --bg: #0a0a0a;
