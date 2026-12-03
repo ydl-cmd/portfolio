@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yail Dominic Lebrillo | Portfolio</title>
+<meta name="description" content="Portfolio of Yail Dominic E. Lebrillo, Computer Engineering student at Holy Cross of Davao College, focused on hardware, electronics and embedded systems.">
+<meta property="og:title" content="Yail Dominic Lebrillo | Computer Engineering Portfolio">
+<meta property="og:description" content="Hardware, electronics and embedded systems projects. Open for OJT.">
+<meta property="og:image" content="assets/profile.webp">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Mr+Dafoe&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <a href="#home" class="brand"><span>Computer Engineering</span><b>Yail Dominic</b></a>
+  <nav class="links" id="links">
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#process">Process</a>
+    <a href="#involvement">Involvement</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="avail"><i></i>Available for OJT</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="bigword" aria-hidden="true">PORTFOLIO</div>
+  <img class="me" src="assets/profile.webp" alt="Portrait of Yail Dominic Lebrillo" width="900" height="1142">
+  <div class="hero-left reveal">
+    <p class="hello">Hello, I'm</p>
+    <h1>Yail Dominic<br>Lebrillo</h1>
+    <p class="role">Computer Engineering Student<br><span class="typed" id="typed">Hardware &amp; Electronics</span><span class="caret"></span></p>
+    <p class="bio">Motivated and detail-oriented BS Computer Engineering student at Holy Cross of Davao College, looking for an On-the-Job Training opportunity in hardware systems, electronics and embedded systems.</p>
+    <div class="cta">
+      <a href="#projects" class="btn solid">View projects</a>
+      <a href="#contact" class="btn ghost">Work with me</a>
+    </div>
+    <p class="loc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>Davao City, Philippines</p>
+  </div>
+  <div class="hero-right reveal">
+    <p class="tag"><span class="spark"></span>Turning circuits and code into working systems.</p>
+    <ul class="stats">
+      <li><b data-count="5">0</b><span>Projects<br>built</span></li>
+      <li><b data-count="4">0</b><span>Certifications<br>&amp; trainings</span></li>
+      <li><b data-count="2">0</b><span>Student<br>organizations</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="band" id="projects">
+  <div class="head reveal">
+    <h2>Selected projects</h2>
+    <span class="rule"></span>
+    <div class="arrows">
+      <button class="arr" data-dir="-1" aria-label="Previous project">&larr;</button>
+      <button class="arr" data-dir="1" aria-label="Next project">&rarr;</button>
+    </div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="Projects"></div>
+</section>
+
+<!-- EDUCATION / PROCESS / QUOTE -->
+<section class="trio">
+  <div class="col edu reveal" id="skills">
+    <h2>Education &amp; skills</h2>
+    <h3>Education</h3>
+    <div class="row"><div><b>BS Computer Engineering</b><span>Holy Cross of Davao College (HCDC)</span></div><em>2022 – Present</em></div>
+    <p class="mini">Relevant coursework</p>
+    <div class="chips plain">
+      <span>Programming Fundamentals</span><span>Object-Oriented Programming</span><span>Digital Electronics</span><span>Computer Networks</span><span>Embedded Systems</span>
+    </div>
+    <h3>Skills</h3>
+    <div class="filters" id="filters" role="tablist"></div>
+    <div class="chips" id="skillChips"></div>
+  </div>
+
+  <div class="col proc reveal" id="process">
+    <h2>How I build</h2>
+    <ol class="steps">
+      <li><span class="n">01</span><span class="ic"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></span><div><b>Analyze</b><p>Understand the problem, the inputs and the outputs the circuit or system needs.</p></div></li>
+      <li><span class="n">02</span><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h6M14 7h6M4 17h4M12 17h8M10 4v6M14 14v6"/></svg></span><div><b>Design</b><p>Plan the circuit, logic or control approach and pick the right components.</p></div></li>
+      <li><span class="n">03</span><span class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></span><div><b>Build</b><p>Breadboard, wire and assemble the hardware prototype.</p></div></li>
+      <li><span class="n">04</span><span class="ic"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span><div><b>Program</b><p>Write the microcontroller or software logic in C++, Arduino or PHP.</p></div></li>
+      <li><span class="n">05</span><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span><div><b>Test &amp; tune</b><p>Troubleshoot, measure and tune until the system is stable and reliable.</p></div></li>
+    </ol>
+  </div>
+
+  <aside class="col quote reveal">
+    <span class="qm">&ldquo;</span>
+    <p>Hands-on with hardware, careful with the details, and ready to learn in a real engineering environment.</p>
+    <span class="sig">Dominic</span>
+    <a href="#contact" class="qlink">Let's build something<br>that works &rarr;</a>
+  </aside>
+</section>
+
+<!-- INVOLVEMENT -->
+<section class="band inv" id="involvement">
+  <div class="head reveal"><h2>Involvement &amp; certifications</h2><span class="rule"></span></div>
+  <div class="inv-grid">
+    <div class="timeline reveal">
+      <div class="t"><em>2024 – Present</em><b>Assistant Business Manager</b><span>Association of Computer Engineering Students (ACES)</span><p>Assists in managing organization activities and coordination tasks, and helps organize academic and student events.</p></div>
+      <div class="t"><em>2023 – Present</em><b>Member</b><span>Institute of Computer Engineers of the Philippines (ICpEP)</span><p>Takes part in seminars, workshops and technical activities.</p></div>
+      <div class="t"><em>Training</em><b>On-the-Job Training</b><span>FIXMYMAC</span><p>Completed on-the-job training.</p></div>
+    </div>
+    <div class="certs reveal">
+      <div class="cert"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><b>Cybersecurity training</b><span>Certificate of Completion · APAC Cybersecurity Fund</span></div>
+      <div class="cert"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><b>Cyberhygiene training</b><span>Certificate of Completion · APAC Cybersecurity Fund</span></div>
+      <div class="cert"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg><b>ICpEP Regional Seminar</b><span>Institute of Computer Engineers of the Philippines</span></div>
+      <div class="cert"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>On-the-Job Training</b><span>FIXMYMAC</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="c-left reveal">
+    <h2>Let's work<br>together <span class="spark"></span></h2>
+    <p>I'm open to OJT and internship opportunities, and to hardware, electronics and embedded systems projects. Send me a message and I'll get back to you.</p>
+    <a href="#contactForm" class="avail big"><i></i>Available for OJT</a>
+  </div>
+  <ul class="c-info reveal">
+    <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><a href="mailto:dominiclebrillo@gmail.com">dominiclebrillo@gmail.com</a><button class="copy" data-copy="dominiclebrillo@gmail.com" aria-label="Copy email">Copy</button></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 9 12 4l9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span><a href="mailto:yaildominic.lebrillo@hcdc.edu.ph">yaildominic.lebrillo@hcdc.edu.ph</a></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><a href="tel:+639519640038">+63 951 964 0038</a></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></span><a href="https://www.facebook.com/search/top?q=Yail%20Dominic%20Lebrillo" target="_blank" rel="noopener">Yail Dominic Lebrillo</a></li>
+    <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span>Davao City, Philippines</span></li>
+  </ul>
+  <form class="form reveal" id="contactForm" novalidate>
+    <h3>Reach out for work</h3>
+    <div class="two">
+      <label>Name<input name="name" id="f-name" autocomplete="name" required></label>
+      <label>Email<input name="email" id="f-email" type="email" autocomplete="email" required></label>
+    </div>
+    <div class="two">
+      <label>Company / organization<input name="company" id="f-company" autocomplete="organization"></label>
+      <label>Opportunity
+        <select name="type" id="f-type">
+          <option>OJT / Internship</option><option>Project</option><option>Part-time work</option><option>Other</option>
+        </select>
+      </label>
+    </div>
+    <label>Message<textarea name="message" id="f-msg" rows="4" required placeholder="Tell me about the role or project"></textarea></label>
+    <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+    <button class="btn solid send" type="submit">Send message <span>&rarr;</span></button>
+    <p class="status" id="status" role="status"></p>
+  </form>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr">2026</span> Yail Dominic E. Lebrillo</span>
+  <a href="#home">Back to top &uarr;</a>
+</footer>
+
+<dialog class="modal" id="modal">
+  <button class="x" id="closeModal" aria-label="Close">&times;</button>
+  <div id="modalBody"></div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
